@@ -1,0 +1,3 @@
+name,lb_score,proxy_bge,proxy_mbert
+run_v8_700.csv,,0.596051,0.527584
+run_v8_700_FPandFN_fixed.csv,,0.788936,0.730981

@@ -1,0 +1,1370 @@
+{
+  "n_start": 1937,
+  "n_final": 1719,
+  "stage0": {
+    "removed_empty": 41,
+    "removed_url_dup": 24,
+    "removed_text_dup": 12,
+    "details": [
+      {
+        "web_id": "16",
+        "reason": "empty",
+        "url": "https://alfabank.ru/alfafuture/authorization/"
+      },
+      {
+        "web_id": "33",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/alfafuture/partnerform/",
+        "kept_web_id": "31"
+      },
+      {
+        "web_id": "35",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/blog/kak-dostich-karernogo-uspeha/",
+        "kept_web_id": "8"
+      },
+      {
+        "web_id": "36",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/blog/obuchenie-ii-dlya-prepodavateley/?oirutpspid=1755624726930_c5572d9909f7ec67fca7df134af42a49_d8j436gdvj2p03ww&oirutpspsc=1755624754539_b4b7e9e807fb72133739ce8807b52a49_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755624754539_46d178d0_0135006b_928033a6e87a79d471a858bfb3a4d257_50AApOxXZ7qDXi7jQuY0OAD37WHJFca%2B4xpI%2FNHQAGFd7LwddZfyk5savs9HxnNSHcSkWEBNbSMHFhdbYRu8MVlV5ngSue2MBBBBpUjcXC02gucmfpuLKqIGSdBI5FRYcd2IJHkGxpnB3S3wyzZnK5mN%2BCwElPHgzcxq6%2FbiAkZfnrsvV2yJlagxcJnEjeoQCuPmCtKPf4P7R7XEXO0NHGXR0QXNf4rLk2JDkpr7HlpnD69xDwPmqy9eDXkJhMJt1isK5o7V8UTduCj8QkR0AJs%2B74pzk1KwGr9hrQGbuSU40lNIR5%2FuooymN60z7v40ENSlsRpsvJowxWMGnqob3jeyovD4kqNvQZ0oNFwgND53i5vHu4bgjgd63SmVYHAUfDmonUTy47C7T07r4gKTZzilREghPq4yC1anWTEdbGGlrpeZkBvjuHVdJyXuHrwoMUdGMxvbSWwkBwihHrI2G1X5%2FKdvRMWepgwMpp52sW0%2B%2B40poxLmFH7aKN2TR3cB%2BekIyKLorAeYgwHc1Hgvkt2jU4832r60vtMFARnKy7swVYSAmI6%2FaKURoOXMzcgcg%2Fmvdepl1anRTT7iitZGehOPj1NrUKCkrHg57eGSZZddeahdRxDiFI94cS3Vq5oAqtKGfsIVzaE9I9IOtlo%2BNJE1kZ%2FPBmqnpkKheTRiwL1l06nUXEdimqNPLNZqNlYqAdys42hU9JiATGu%2F14JyJw76ij5mAcG1jVuJnMSAYAQb16dLcy7usopWFfnxnW0BONeFSMDK6z4HgSJ0bgkZHZbygvbOi5oexN%2Ff4kuVRwsSzqzSipX0uZDdLvDKFGc4HNuo3weS47aKWi19xrSxlgxTSG1P%2F%2F4zmVzG6EKdbjGJ0aV9wRnstSgDBKUavj0%2FAFKlcgmS6aWFQSh03JFoLBLfXVKLtjLt1Xja95ths8426lsBaDTE5i8oCCiABBShT1VmkrrvH0tzp9foZx%2FOw4DWx3fCXGex61ikumGKqibhlJVBWBy4aYF0tyPavvgcZFqgxUOHtmuDVGqwmpJl3kNXrcJBVJUYMN2q%2FkZDYz8NKKp8Q8XAlK1rCO%2FlMFKUGMWHaEGafRKaQoO5Q4xMMYDcq3ew6uKA73NDfjQw%2Bg8k0Sl9QhcYTYueNPN6H25Dwl8O0sIb7EB7rD3%2FWUZEXEuf7zsDUGe1rjqpzMWg4SELba%2BJ5L9vsotWpvjCnO40KXV7c%2FlorexUn2fhQ5T%2FaggpKugHWsxthVBUs%3D",
+        "kept_web_id": "9"
+      },
+      {
+        "web_id": "37",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/actions/rules/",
+        "kept_web_id": "4"
+      },
+      {
+        "web_id": "38",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/blog/kak-dostich-karernogo-uspeha/?oirutpspid=1755624904390_f4341ce5b8491fece1822deebd2f7b8d_p7wx4d8psjcwikfp&oirutpspsc=1755624930081_ebf6f018ff0847512943593951ed2071_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755624930081_40b9570c_0135006b_75b22fc7e136353fa609de10214fb4b6_84TE6K%2BbK35HE%2BKnBgp7%2F9S7ISWM2Yp6J1mMsJ0URayRqHhROlO2X1dfeoMLAjCR2YhoHAWBIefDKdsfJdfB9J0ZKjxRfalAyFWF6QQYG%2BL6xiNqM1%2FP5m5FhZQMKBmdtZFEYD7Kil0FkOG0j%2Fok6FXJPGBJULUsAYuup7omR4uT2n9jFKDFUWx8vN2AQaXXzq8qTpdDM0c%2FBHGIEClI0amVFUmCu84HXyeH3tY%2FXZmjQ2M1Ss%2Bqb%2BrhwTG8%2FnwqMzb28s3FVCmgHOw2XEATbybbmgeLZqDup129fYOFNMTKb1g7h9KycL4LvU%2F2wivkzJGhbnSIisTdVxbqsi%2FPw6qW4IyKn3%2B9hRQkIDgILYuTp9fHntye%2B2LpOeF4RAWIIZyNMOrXoE9XevuWGqdwxL14WF0mkiL3TptJTQVQcFm2q4nsA9eogUaTBZoGiDvFX3Ijb8N9fNAfNLFiqgoKqeHAtxNc%2BY5aFDC24m6NcsrjuTnXCtIEisIczedfQxAN8TzY1vCQF2SbPcyoYBOBIbtvn0vCgqRCyzERbdL%2FqsRNsJDslot4UQmU9bjV%2FAt%2F4ZNlln3puS1VAvL2znpr75ezQxdIlLRYYA39lYpRhKlhnE0zCNYEe2BNPamzphFWyrpuvg3xscE77h7KQgIrZS2lj7sbvrdSWpVpQHr0rJHLncQoX16KX1cQxhYuajn9xJEjFEzIiHxUX6%2BjmkY2%2BuK%2BLhIZ9aV5Q72MsJhUE%2BfPm1sPNtKidk4p6Y2FURDEz7lYvNLfLvOZFmQaES0OYuq25rqTrg4wwAPCN417Gu7WkML2jcipbMUS4LYMWyfow5zPc4rXpn5CGW2yrIWH%2BEt8fTvnwiNlRPr4PoVSInXJmW29AdCl1BswtW6mCS70SpFifYrdtXFZHGSoiVw77sSBQveuDv0pYObn53mP38ryZxEULPD22zA8OPQcILK7TVKCzvcrW4e%2F6%2FgbB%2FLSfM77Z75EW6EXQJiqHZKWORWMoVEsBIx5dWyDM66mzA2QQpTVN5%2BKe39MVqDmilnNv0%2BR0j1MqQjMxZ7uMltXLvkwnmwyHfSUWXM8%2F5EoZoPk3bt4PY5igdZeDU%2FtB0AB9ESQZzPzLqC9Rja3NM3lncDole0xD9NcgUMd%2F7c%2B1mbmRhPCloXXoIS%2F4fG7HYoHnzd7i9fuNCN5Yn1tgIlkpOzIzHk38nMD904a6z6EUiN1y7nJ4w5o1DUcF%2By%2FldMhZp%2BdyeKa595UmRTlLM",
+        "kept_web_id": "8"
+      },
+      {
+        "web_id": "39",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/courses/pm/?oirutpspid=1755624904390_f4341ce5b8491fece1822deebd2f7b8d_p7wx4d8psjcwikfp&oirutpspsc=1755624954587_77c893413782f7f886513523529b360f_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755624954587_29b7bb01_0135006b_c40e257dfb3f24c832ec25b4ade08f02_88sfZ%2FNids%2Baaz4UXvE3R2j5lsRAr%2FLpkQR9Yd24MSlDto%2BXPh9227Jye5noKClUdPSljXkqrkYA7EU%2Begj65R%2B%2BMslXdFjEre1xaoYjP3cP3%2BPOBxB0rA1NaWDxIQV9epq%2BowcT5%2B%2B4KLwC36zRSAVw7NENbnfawyavQ8qfAytgsPGcCDmNoLRBUFu6r27BMuOCzyu0aFCsHCCc5TUMJD6Osvomp56j6noDZLX1FDl8jm6GUGXgzYjFzSRUMdMYwRAdFZno4DnEhTgDWXtnf4ID%2FndqqE3DBYRxWBiuqFAj5UC%2FXKr%2F15WTJ14k1elHCem0TANTr%2BUr%2BnP7h5cKoyiJvQPnp7IaWKg4w0cXJ0luvooyor33%2FRBBzdSMXWFpZwa7Yl%2FP8s2icl4Y%2FTmMFCGQVb04Cb1FEGG3rCgofRE0ZlBqhybyxWxmN6r1Ia9XKHpXzgLgVh87PBhUB4cnbk7O71B0cdTrvzkcVYlNph4nxpzUui31a2XlOCCKemZ85tIXO73dvXKBthErz0885cSWQnou4anHqegV%2FAD32sYrapd%2Fg7OuFbwssBbT9tdvmsy%2BgPNSxt7Kei4Xk%2BNXDwS0mKB8bbHZtUUpEvqtduhERLmgXiv9Z5BDYdjMnot1seWVidkg3NQkFsL9oWEpR4gIgGLWPJnYvX2xhC1f0cB66LYnQ3Jz77p6PCFxAUVdGOm8dnFv4%2BuXd3tCzr9jWhXFmcF9PNDIlGaZb9u7f3cC4ra%2Bahn9xZFhBQzoqHx0L%2BySu9f3%2BkMevDKLdTYKYo%2FPkwvXsIVt2%2BMvJ1KgVn4J%2Bb8lkaDlzInoPgPdL3BLBea5Ih6t8MmRZT2A34mg6xNoV55Qyu9GgGnWH1mqfUaQ5LSI2CL7xj84FFgDgyxCG222jRKv%2BNicfDiHw6p3XwvojKeSgSGazk%2FKAoJUorsh0UzyfwnVmzYVGNebOwfeVmh3b6PUADhsnMcdfirftpvh1IDZaXbE8m20SXaxvVX4qYS8QSOrFppLp97Dg%2Blhe2G%2FNlyypx6aYXpHgaV2qVpivDdYb4JrJ%2Ba6A19%2BckIWF7mDXyjR%2BbRWGBz6C03nAfCWnVimbdYxcSGqaCptZR9nu4RY1gvLNzHyKFhL1RENzbAAXCz4P2pkk0piE%2F2jtpk8JfGo%2BsVhks0S1O6Ba95WkiJ2jdlZvfURkP4pc2hzY4aPaqrqyuJHMfh5Cf1EEOE0jlgle8W%2Fz%2B0AbtI7Eh3nNZ%2FZK2yVlZU6DJnQUp8a6MrA%3D%3D",
+        "kept_web_id": "19"
+      },
+      {
+        "web_id": "57",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/corporate/agent/potok-credit-cib/?oirutpspid=1755624904390_f4341ce5b8491fece1822deebd2f7b8d_p7wx4d8psjcwikfp&oirutpspsc=1755625018977_a428ac187abba78a155394c61371e329_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755625018977_08deed0d_0135006b_b68ba629333bf17c0daacb9f22e105c3_90zQqLOjN45bK%2F7XGrJ0BWm4VwUAYLWuXkS9oJx5cGmA9UxUft43mnMyu1av72YUtbVkTDnp7QXDrOX%2FO8m75dDx9Q4XtRmFbK2xqcXgfDfOniIPR9c748oNqaGw4EQ9udl9YEfSpq55aHzFkGOWCMQxLRBNrTSZAGZvgoteQmun9z5TSPjM4XUBkJj5bC2B86JDDmt7LxdjXOBdpPRNZP3NcTlmZt%2FiKzrDq%2FIyW3m9z69HEKajjkuFDeUdYSSrjH6L4okpdZmkdBnAnOrkH%2BMzngfr2jM6ULUQic2pO9DEkHK7K%2Bw%2FhkIlB9%2FNm06R27h0TdCzzNR6m2aLZjYKcj%2BfEkqXVzLLj%2Bg8wFT0gF%2Fd3ytzphImiG6g3TVJPcAZ9dSZQP7vUotQEu6mi0qi9ICQBawpiJ7G0qD1TzmZvQWFi%2F2v9je7i1jc%2BE%2FFRr7Xy5nnrlKyeyGMi6jgwbYSX%2Fr9WRTExOStfg%2Bt5MY21t6ClltlSAqyjvTVecC9O%2Bce4FFJ4K8NSMTnMSLpvHzYRHF1A7vunnrWVBl07WGxaqJamPVs4zMu14gMsEiFZG2v%2BytZRxRDxb1Jeu7WgiJ2L5u7L2c8zPDIRAXZ0Y1JMg509dlAPO6wivQg15lNfQvz4QJybh1ptaVBlII6bh76Uds5lXn%2BZqzLfj1xRWyekIC9r3noA7Myrns6%2FOIiwgYd2ahwNQLB9Jx4J%2BuD338iG8amWmJdzaGpVST6YfxsIAfjs3dPKtqOhlIh9f2ZWT0E4JB3bSdnaoPeriDKFMapcv4%2BUmqXZyvy%2Fmt317LjNS7qum5EsSE1nFk5fMaQYrQI17R7QL6uMotWIfnFHW4U6Hek86AK4F%2BW0zD9LojqPQXSIXFNHGi5hFWPpOzFsh5U3qjyTRGiMoFFLODAFHQxD8u6cscAw3Yujn6q42ZnZ%2FgOX0py6J6TrHB3WrG8uHSfozI7zdMDT3er3Agwa3iblnNS%2FE545D3E2yCWwRgqnRUZuZUMINCthAz69u8Dsy4nTY0QwhNSuB8K%2Bv7N1iBmCdpNP88QU7zMKYdLQh5ustrWrnmwHe%2B4%2BUEFyeCuTCMmc5HXXAjKrYTaEdZtiX2btFKxVUyf77SMr9%2F9gN2mC4qRM3FYNeQwiFMkDzaZfS0OayXkH4FgFS3RJvU9apElBEZ1W4ye8cKVJjqJ3u1yQRpRp1ggm9q%2FttM2%2FY6%2FbculcSF0TRlovoRSr%2FXrN7kxuqrvJCx%2Bwa8NUrilxWn5tVXojq9DEAbw%3D%3D",
+        "kept_web_id": "54"
+      },
+      {
+        "web_id": "58",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/corporate/agent/rko-prod-set/",
+        "kept_web_id": "54"
+      },
+      {
+        "web_id": "73",
+        "reason": "empty",
+        "url": "https://alfabank.ru/corporate/investments/"
+      },
+      {
+        "web_id": "82",
+        "reason": "empty",
+        "url": "https://alfabank.ru/corporate/likvidnost/notes/contacts/"
+      },
+      {
+        "web_id": "111",
+        "reason": "empty",
+        "url": "https://alfabank.ru/everyday/online/kiosk/"
+      },
+      {
+        "web_id": "157",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/credit-cards/100-days/kazan/",
+        "kept_web_id": "155"
+      },
+      {
+        "web_id": "158",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/credit-cards/100-days/voronezh/",
+        "kept_web_id": "155"
+      },
+      {
+        "web_id": "234",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/ipoteka-na-15-let/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "235",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/ipoteka-na-25-let/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "238",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/ipoteka-na-5-let/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "239",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/ipoteka-na-7000000-rublej/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "266",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/vtorichnoe-zhile/ekaterinburg/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "267",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/get-money/mortgage/vtorichnoe-zhile/spb/",
+        "kept_web_id": "233"
+      },
+      {
+        "web_id": "403",
+        "reason": "empty",
+        "url": "https://alfabank.ru/lp/crm/invest/bspercent_12/"
+      },
+      {
+        "web_id": "413",
+        "reason": "empty",
+        "url": "https://alfabank.ru/lp/retail/family/info/kidsmobile/parents_onboarding/"
+      },
+      {
+        "web_id": "468",
+        "reason": "empty",
+        "url": "https://alfabank.ru/news/"
+      },
+      {
+        "web_id": "542",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2021-2-10-74860/"
+      },
+      {
+        "web_id": "562",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-4-25-87367/"
+      },
+      {
+        "web_id": "563",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-4-6-87359/"
+      },
+      {
+        "web_id": "564",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-4-7-87360/"
+      },
+      {
+        "web_id": "566",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-5-31-87377/"
+      },
+      {
+        "web_id": "567",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-5-5-87370/"
+      },
+      {
+        "web_id": "568",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-6-15-87380/"
+      },
+      {
+        "web_id": "571",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2022-6-30-87385/"
+      },
+      {
+        "web_id": "575",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2023-12-19/"
+      },
+      {
+        "web_id": "578",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2024-12-02/"
+      },
+      {
+        "web_id": "579",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2024-12-19/"
+      },
+      {
+        "web_id": "587",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2024-5-31/"
+      },
+      {
+        "web_id": "588",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2024-6-21/"
+      },
+      {
+        "web_id": "590",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2024-7-31/"
+      },
+      {
+        "web_id": "593",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2025-01-31/"
+      },
+      {
+        "web_id": "594",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2025-02-28/"
+      },
+      {
+        "web_id": "595",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2025-04-24/"
+      },
+      {
+        "web_id": "597",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2025-07-31/"
+      },
+      {
+        "web_id": "599",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2025-07-4/"
+      },
+      {
+        "web_id": "620",
+        "reason": "text_dup",
+        "url": "https://alfabank.ru/sme/cards/creditcard/personal/",
+        "kept_web_id": "470"
+      },
+      {
+        "web_id": "861",
+        "reason": "empty",
+        "url": "https://alfabank.ru/everyday/cards/ref12/"
+      },
+      {
+        "web_id": "1006",
+        "reason": "empty",
+        "url": "https://alfabank.ru/get-money/mortgage/ipoteka-s-dostavkoi/"
+      },
+      {
+        "web_id": "1063",
+        "reason": "empty",
+        "url": "https://alfabank.ru/help/articles/debit-cards/"
+      },
+      {
+        "web_id": "1205",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/get-money/credit/credit-cash/",
+        "kept_web_id": "271"
+      },
+      {
+        "web_id": "1246",
+        "reason": "empty",
+        "url": "https://alfabank.ru/lp/retail/x5/5ka/"
+      },
+      {
+        "web_id": "1317",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/insurance-digital/"
+      },
+      {
+        "web_id": "1320",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/partners/page-12/"
+      },
+      {
+        "web_id": "1513",
+        "reason": "empty",
+        "url": "https://alfabank.ru/retail/tariffs/update/2021-3-22-77402/"
+      },
+      {
+        "web_id": "1671",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/everyday/debit-cards/?rp-tab=stickers",
+        "kept_web_id": "1616"
+      },
+      {
+        "web_id": "1679",
+        "reason": "empty",
+        "url": "https://alfabank.ru/help/articles/credit/"
+      },
+      {
+        "web_id": "1703",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/courses/",
+        "kept_web_id": "14"
+      },
+      {
+        "web_id": "1707",
+        "reason": "empty",
+        "url": "https://alfabank.servicecdn.ru/site-upload/c7/3f/2363/Private_s_1082025.pdf"
+      },
+      {
+        "web_id": "1708",
+        "reason": "empty",
+        "url": "https://alfabank.servicecdn.ru/site-upload/85/cf/2363/deposits_alfa_fin_club_7082025.pdf"
+      },
+      {
+        "web_id": "1709",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/alfafuture/courses/",
+        "kept_web_id": "14"
+      },
+      {
+        "web_id": "1717",
+        "reason": "empty",
+        "url": "https://alfabank.ru/sme/abp/services/"
+      },
+      {
+        "web_id": "1745",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/everyday/debit-cards/",
+        "kept_web_id": "1616"
+      },
+      {
+        "web_id": "1772",
+        "reason": "empty",
+        "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/YandexPlus_CC.pdf"
+      },
+      {
+        "web_id": "1776",
+        "reason": "url_dup",
+        "url": "https://alfabank.servicecdn.ru/site-upload/f4/cb/2365/FIZ_CARD_INTERNET_RESURS_2025_07_04.pdf",
+        "kept_web_id": "1757"
+      },
+      {
+        "web_id": "1777",
+        "reason": "url_dup",
+        "url": "https://alfabank.servicecdn.ru/site-upload/d5/72/2365/tariffs_withoutDKBO_1042024.pdf",
+        "kept_web_id": "1765"
+      },
+      {
+        "web_id": "1806",
+        "reason": "empty",
+        "url": "https://alfabank.servicecdn.ru/site-upload/76/b3/2363/social_alfa_29072025.pdf"
+      },
+      {
+        "web_id": "1878",
+        "reason": "empty",
+        "url": "https://www.alfabank.by/upload/docs/bank/lichenzia.pdf"
+      },
+      {
+        "web_id": "1882",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/sitemap/",
+        "kept_web_id": "1428"
+      },
+      {
+        "web_id": "1883",
+        "reason": "empty",
+        "url": "https://alfabank.servicecdn.ru/site-upload/5c/92/2363/deposits_alfa_16082025.pdf"
+      },
+      {
+        "web_id": "1896",
+        "reason": "url_dup",
+        "url": "https://private.auth.alfabank.ru/passport/cerberus-mini-blue/dashboard-blue/card_account?is_webview=true&response_type=code&client_id=click-web-v2&scope=openid%20click-web&acr_values=card_account:sms&non_authorized_user=true",
+        "kept_web_id": "1567"
+      },
+      {
+        "web_id": "1910",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/everyday/online/alfaclick/cards/block/",
+        "kept_web_id": "106"
+      },
+      {
+        "web_id": "1911",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/get-money/credit/refinancing/?ysclid=mekivcppks84804033&utm_referrer=https%3a%2f%2fya.ru%2f",
+        "kept_web_id": "979"
+      },
+      {
+        "web_id": "1918",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/help/articles/credit/uvelichit-srok-kreditovaniya/",
+        "kept_web_id": "1061"
+      },
+      {
+        "web_id": "1922",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/help/t/retail/debitcards/vipusk-perevipusk-i-blokirovka-karti/kak-zakazat-kartu/ne-mogu-zabrat-kartu-v-naznachennoe-vremya-ili-naznachennom-meste-chto-delat/",
+        "kept_web_id": "1897"
+      },
+      {
+        "web_id": "1924",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/retail/notification/",
+        "kept_web_id": "478"
+      },
+      {
+        "web_id": "1925",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/help/articles/credit-cards/kak-kopit-mili/",
+        "kept_web_id": "1028"
+      },
+      {
+        "web_id": "1926",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/help/articles/debit-cards/bankovskaya-karta-v-stop-liste-chto-delat/",
+        "kept_web_id": "1064"
+      },
+      {
+        "web_id": "1927",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/help/articles/debit-cards/chem-debetovaya-karta-otlichaetsa-ot-obichnoy/",
+        "kept_web_id": "1065"
+      },
+      {
+        "web_id": "1933",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/get-money/land/credit-holidays/",
+        "kept_web_id": "1680"
+      },
+      {
+        "web_id": "1937",
+        "reason": "url_dup",
+        "url": "https://alfabank.ru/everyday/smart/",
+        "kept_web_id": "126"
+      }
+    ]
+  },
+  "stage1": {
+    "families_total": 59,
+    "families_collapsed": 16,
+    "docs_removed": 68,
+    "families": [
+      {
+        "family": "airplane",
+        "count_before": 3,
+        "kept_web_id": "1823",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/f3/59/2363/airplane_01_06_2024.pdf",
+        "kept_date": "2024-06-01",
+        "removed": [
+          {
+            "web_id": "1829",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/airplane_01_02_2021_1.pdf",
+            "stem": "airplane_01_02_2021_1"
+          },
+          {
+            "web_id": "1866",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/airplane_01.02.2017.pdf",
+            "stem": "airplane_01.02.2017"
+          }
+        ]
+      },
+      {
+        "family": "alfa",
+        "count_before": 34,
+        "kept_web_id": "1706",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/c4/4c/2363/alfa_1082025.pdf",
+        "kept_date": "2025-08-01",
+        "removed": [
+          {
+            "web_id": "1810",
+            "url": "https://alfabank.servicecdn.ru/site-upload/7c/5d/2363/alfa_5072025.pdf",
+            "stem": "alfa_5072025"
+          },
+          {
+            "web_id": "1811",
+            "url": "https://alfabank.servicecdn.ru/site-upload/d9/d9/2363/alfa_01062025.pdf",
+            "stem": "alfa_01062025"
+          },
+          {
+            "web_id": "1812",
+            "url": "https://alfabank.servicecdn.ru/site-upload/09/45/2363/alfa_25042025_1.pdf",
+            "stem": "alfa_25042025_1"
+          },
+          {
+            "web_id": "1813",
+            "url": "https://alfabank.servicecdn.ru/site-upload/4e/e8/2363/alfa_132025.pdf",
+            "stem": "alfa_132025"
+          },
+          {
+            "web_id": "1814",
+            "url": "https://alfabank.servicecdn.ru/site-upload/fc/ca/2363/alfa_01022025.pdf",
+            "stem": "alfa_01022025"
+          },
+          {
+            "web_id": "1815",
+            "url": "https://alfabank.servicecdn.ru/site-upload/fe/30/2363/alfa_01012025.pdf",
+            "stem": "alfa_01012025"
+          },
+          {
+            "web_id": "1816",
+            "url": "https://alfabank.servicecdn.ru/site-upload/dc/8d/2363/alfa_05122024.pdf",
+            "stem": "alfa_05122024"
+          },
+          {
+            "web_id": "1817",
+            "url": "https://alfabank.servicecdn.ru/site-upload/3b/65/2363/alfa_01122024.pdf",
+            "stem": "alfa_01122024"
+          },
+          {
+            "web_id": "1818",
+            "url": "https://alfabank.servicecdn.ru/site-upload/08/c1/2363/alfa_06092024.pdf",
+            "stem": "alfa_06092024"
+          },
+          {
+            "web_id": "1819",
+            "url": "https://alfabank.servicecdn.ru/site-upload/db/8e/2363/alfa_01092024.pdf",
+            "stem": "alfa_01092024"
+          },
+          {
+            "web_id": "1820",
+            "url": "https://alfabank.servicecdn.ru/site-upload/46/85/2363/alfa_01082024.pdf",
+            "stem": "alfa_01082024"
+          },
+          {
+            "web_id": "1821",
+            "url": "https://alfabank.servicecdn.ru/site-upload/71/df/2363/alfa_01072024.pdf",
+            "stem": "alfa_01072024"
+          },
+          {
+            "web_id": "1822",
+            "url": "https://alfabank.servicecdn.ru/site-upload/68/10/2363/alfa_01062024.pdf",
+            "stem": "alfa_01062024"
+          },
+          {
+            "web_id": "1828",
+            "url": "https://alfabank.servicecdn.ru/site-upload/ba/a5/2363/alfa_01042024.pdf",
+            "stem": "alfa_01042024"
+          },
+          {
+            "web_id": "1833",
+            "url": "https://alfabank.servicecdn.ru/site-upload/f7/46/2363/alfa_01032024.pdf",
+            "stem": "alfa_01032024"
+          },
+          {
+            "web_id": "1837",
+            "url": "https://alfabank.servicecdn.ru/site-upload/6a/92/2363/alfa_06022024.pdf",
+            "stem": "alfa_06022024"
+          },
+          {
+            "web_id": "1838",
+            "url": "https://alfabank.servicecdn.ru/site-upload/d5/95/2363/alfa_01122023.pdf",
+            "stem": "alfa_01122023"
+          },
+          {
+            "web_id": "1839",
+            "url": "https://alfabank.servicecdn.ru/site-upload/9f/b1/2363/alfa_01112023.pdf",
+            "stem": "alfa_01112023"
+          },
+          {
+            "web_id": "1840",
+            "url": "https://alfabank.servicecdn.ru/site-upload/06/45/2363/alfa_01102023.pdf",
+            "stem": "alfa_01102023"
+          },
+          {
+            "web_id": "1841",
+            "url": "https://alfabank.servicecdn.ru/site-upload/fa/7d/2363/alfa_01092023.pdf",
+            "stem": "alfa_01092023"
+          },
+          {
+            "web_id": "1842",
+            "url": "https://alfabank.servicecdn.ru/site-upload/1b/07/2363/alfa_01082023.pdf",
+            "stem": "alfa_01082023"
+          },
+          {
+            "web_id": "1843",
+            "url": "https://alfabank.servicecdn.ru/site-upload/e1/3f/2363/alfa_01062023.pdf",
+            "stem": "alfa_01062023"
+          },
+          {
+            "web_id": "1844",
+            "url": "https://alfabank.servicecdn.ru/site-upload/5a/8e/2363/alfa_01042023.pdf",
+            "stem": "alfa_01042023"
+          },
+          {
+            "web_id": "1845",
+            "url": "https://alfabank.servicecdn.ru/site-upload/61/7f/2363/alfa_01022023.pdf",
+            "stem": "alfa_01022023"
+          },
+          {
+            "web_id": "1847",
+            "url": "https://alfabank.servicecdn.ru/site-upload/72/27/2363/alfa_01122022.pdf",
+            "stem": "alfa_01122022"
+          },
+          {
+            "web_id": "1848",
+            "url": "https://alfabank.servicecdn.ru/site-upload/f7/fa/2363/alfa_01112022.pdf",
+            "stem": "alfa_01112022"
+          },
+          {
+            "web_id": "1849",
+            "url": "https://alfabank.servicecdn.ru/site-upload/90/e5/2363/alfa_01102022.pdf",
+            "stem": "alfa_01102022"
+          },
+          {
+            "web_id": "1850",
+            "url": "https://alfabank.servicecdn.ru/site-upload/68/02/2363/alfa_01082022.pdf",
+            "stem": "alfa_01082022"
+          },
+          {
+            "web_id": "1851",
+            "url": "https://alfabank.servicecdn.ru/site-upload/f4/d7/2363/alfa_01072022.pdf",
+            "stem": "alfa_01072022"
+          },
+          {
+            "web_id": "1852",
+            "url": "https://alfabank.servicecdn.ru/site-upload/b5/d8/2363/alfa_01062022.pdf",
+            "stem": "alfa_01062022"
+          },
+          {
+            "web_id": "1853",
+            "url": "https://alfabank.servicecdn.ru/site-upload/d4/17/2363/alfa_18.04.2022.pdf",
+            "stem": "alfa_18.04.2022"
+          },
+          {
+            "web_id": "1854",
+            "url": "https://alfabank.servicecdn.ru/site-upload/7e/18/2363/alfa_11.03.2022.pdf",
+            "stem": "alfa_11.03.2022"
+          },
+          {
+            "web_id": "1857",
+            "url": "https://alfabank.servicecdn.ru/files/retail/tariffs/alfa_01102021_V2.pdf",
+            "stem": "alfa_01102021_V2"
+          }
+        ]
+      },
+      {
+        "family": "alfa_sa",
+        "count_before": 4,
+        "kept_web_id": "1860",
+        "kept_url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/alfa_sa_01042021.pdf",
+        "kept_date": "2021-04-01",
+        "removed": [
+          {
+            "web_id": "1864",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/alfa_sa_01022021.pdf",
+            "stem": "alfa_sa_01022021"
+          },
+          {
+            "web_id": "1868",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/alfa_sa_01012021.pdf",
+            "stem": "alfa_sa_01012021"
+          },
+          {
+            "web_id": "1869",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/alfa_sa_01112020.pdf",
+            "stem": "alfa_sa_01112020"
+          }
+        ]
+      },
+      {
+        "family": "blitz",
+        "count_before": 3,
+        "kept_web_id": "1831",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/5b/56/2363/blitz_1042024.pdf",
+        "kept_date": "2024-04-01",
+        "removed": [
+          {
+            "web_id": "1835",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/blitz_01012021.pdf",
+            "stem": "blitz_01012021"
+          },
+          {
+            "web_id": "1872",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/blitz_01112020.pdf",
+            "stem": "blitz_01112020"
+          }
+        ]
+      },
+      {
+        "family": "ct",
+        "count_before": 2,
+        "kept_web_id": "1760",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/a2/83/2365/ct-12-5062025.pdf",
+        "kept_date": "2025-06-05",
+        "removed": [
+          {
+            "web_id": "1761",
+            "url": "https://alfabank.servicecdn.ru/site-upload/58/30/2365/ct-12-30052025.pdf",
+            "stem": "ct-12-30052025"
+          }
+        ]
+      },
+      {
+        "family": "current",
+        "count_before": 3,
+        "kept_web_id": "1855",
+        "kept_url": "https://alfabank.servicecdn.ru/files/retail/tariffs/current_01072021_2.pdf",
+        "kept_date": "2021-07-01",
+        "removed": [
+          {
+            "web_id": "1861",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/current_16062021.pdf",
+            "stem": "current_16062021"
+          },
+          {
+            "web_id": "1863",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/current_13.04.2020.pdf",
+            "stem": "current_13.04.2020"
+          }
+        ]
+      },
+      {
+        "family": "dogovor_cbo",
+        "count_before": 2,
+        "kept_web_id": "1704",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/e3/30/1869/dogovor_cbo_1082025.pdf?previewDocument=true",
+        "kept_date": "2025-08-01",
+        "removed": [
+          {
+            "web_id": "1705",
+            "url": "https://alfabank.servicecdn.ru/site-upload/f4/c4/1869/dogovor_cbo_1072025.pdf?previewDocument=true",
+            "stem": "dogovor_cbo_1072025"
+          }
+        ]
+      },
+      {
+        "family": "dogovor_x5",
+        "count_before": 2,
+        "kept_web_id": "1758",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/fc/46/2365/dogovor_x5_30062025.pdf",
+        "kept_date": "2025-06-30",
+        "removed": [
+          {
+            "web_id": "1762",
+            "url": "https://alfabank.servicecdn.ru/site-upload/2d/76/2365/dogovor_x5_5062025.pdf",
+            "stem": "dogovor_x5_5062025"
+          }
+        ]
+      },
+      {
+        "family": "fly-s7",
+        "count_before": 2,
+        "kept_web_id": "1827",
+        "kept_url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/fly-s7_01_02_21_1.pdf",
+        "kept_date": "2021-02-01",
+        "removed": [
+          {
+            "web_id": "1865",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/fly-s7_08.09.17.pdf",
+            "stem": "fly-s7_08.09.17"
+          }
+        ]
+      },
+      {
+        "family": "invest_prof",
+        "count_before": 7,
+        "kept_web_id": "1787",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/a1/8c/2366/invest_prof_v7.pdf",
+        "kept_date": null,
+        "removed": [
+          {
+            "web_id": "1788",
+            "url": "https://alfabank.servicecdn.ru/site-upload/b1/1c/2366/invest_prof_v6.pdf",
+            "stem": "invest_prof_v6"
+          },
+          {
+            "web_id": "1789",
+            "url": "https://alfabank.servicecdn.ru/site-upload/b4/90/2366/invest_prof_v5.pdf",
+            "stem": "invest_prof_v5"
+          },
+          {
+            "web_id": "1790",
+            "url": "https://alfabank.servicecdn.ru/site-upload/fa/a0/2366/invest_prof_v4.pdf",
+            "stem": "invest_prof_v4"
+          },
+          {
+            "web_id": "1791",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/invest_prof_v3.pdf",
+            "stem": "invest_prof_v3"
+          },
+          {
+            "web_id": "1792",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/invest_prof_v2.pdf",
+            "stem": "invest_prof_v2"
+          },
+          {
+            "web_id": "1793",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/invest_prof.pdf",
+            "stem": "invest_prof"
+          }
+        ]
+      },
+      {
+        "family": "nakopilka",
+        "count_before": 3,
+        "kept_web_id": "1824",
+        "kept_url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/nakopilka_01012021.pdf",
+        "kept_date": "2021-01-01",
+        "removed": [
+          {
+            "web_id": "1870",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/nakopilka_01112020.pdf",
+            "stem": "nakopilka_01112020"
+          },
+          {
+            "web_id": "1874",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/nakopilka_16122020_.pdf",
+            "stem": "nakopilka_16122020_"
+          }
+        ]
+      },
+      {
+        "family": "now7",
+        "count_before": 3,
+        "kept_web_id": "1832",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/31/0c/2363/now7_1042024.pdf",
+        "kept_date": "2024-04-01",
+        "removed": [
+          {
+            "web_id": "1836",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/now7_01012021.pdf",
+            "stem": "now7_01012021"
+          },
+          {
+            "web_id": "1873",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/now7_01112020.pdf",
+            "stem": "now7_01112020"
+          }
+        ]
+      },
+      {
+        "family": "pravila_perevod_bez_otkr_scheta_bpa_pochta",
+        "count_before": 5,
+        "kept_web_id": "1781",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/af/cc/2366/pravila_perevod_bez_otkr_scheta_bpa_pochta_26052025.pdf",
+        "kept_date": "2025-05-26",
+        "removed": [
+          {
+            "web_id": "1782",
+            "url": "https://alfabank.servicecdn.ru/site-upload/b9/e0/2366/pravila_perevod_bez_otkr_scheta_bpa_pochta_20032025.pdf",
+            "stem": "pravila_perevod_bez_otkr_scheta_bpa_pochta_20032025"
+          },
+          {
+            "web_id": "1798",
+            "url": "https://alfabank.servicecdn.ru/site-upload/29/ef/2366/pravila_perevod_bez_otkr_scheta_bpa_pochta_17012025.pdf",
+            "stem": "pravila_perevod_bez_otkr_scheta_bpa_pochta_17012025"
+          },
+          {
+            "web_id": "1799",
+            "url": "https://alfabank.servicecdn.ru/site-upload/28/e9/2366/pravila_perevod_bez_otkr_scheta_bpa_pochta_30092024.pdf",
+            "stem": "pravila_perevod_bez_otkr_scheta_bpa_pochta_30092024"
+          },
+          {
+            "web_id": "1802",
+            "url": "https://alfabank.servicecdn.ru/site-upload/0c/0e/2366/pravila_perevod_bez_otkr_scheta_bpa_pochta_26012023.pdf",
+            "stem": "pravila_perevod_bez_otkr_scheta_bpa_pochta_26012023"
+          }
+        ]
+      },
+      {
+        "family": "private",
+        "count_before": 4,
+        "kept_web_id": "1858",
+        "kept_url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/private_06082021.pdf",
+        "kept_date": "2021-08-06",
+        "removed": [
+          {
+            "web_id": "1859",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/private_01072021.pdf",
+            "stem": "private_01072021"
+          },
+          {
+            "web_id": "1862",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/private_02022021.pdf",
+            "stem": "private_02022021"
+          },
+          {
+            "web_id": "1867",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/private_01012021.pdf",
+            "stem": "private_01012021"
+          }
+        ]
+      },
+      {
+        "family": "rules_pravila_pokupki_slitkov_dragmetallov",
+        "count_before": 4,
+        "kept_web_id": "1779",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/44/f4/2366/rules_pravila_pokupki_slitkov_dragmetallov_18032025.pdf",
+        "kept_date": "2025-03-18",
+        "removed": [
+          {
+            "web_id": "1780",
+            "url": "https://alfabank.servicecdn.ru/site-upload/f2/7f/2366/rules_pravila_pokupki_slitkov_dragmetallov_v3.pdf",
+            "stem": "rules_pravila_pokupki_slitkov_dragmetallov_v3"
+          },
+          {
+            "web_id": "1800",
+            "url": "https://alfabank.servicecdn.ru/site-upload/6e/11/2366/rules_pravila_pokupki_slitkov_dragmetallov_v2.pdf",
+            "stem": "rules_pravila_pokupki_slitkov_dragmetallov_v2"
+          },
+          {
+            "web_id": "1803",
+            "url": "https://alfabank.servicecdn.ru/site-upload/05/af/2366/rules_pravila_pokupki_slitkov_dragmetallov_v1.pdf",
+            "stem": "rules_pravila_pokupki_slitkov_dragmetallov_v1"
+          }
+        ]
+      },
+      {
+        "family": "timemoney_pu",
+        "count_before": 3,
+        "kept_web_id": "1830",
+        "kept_url": "https://alfabank.servicecdn.ru/site-upload/e1/b8/2363/timemoney_pu_1042024.pdf",
+        "kept_date": "2024-04-01",
+        "removed": [
+          {
+            "web_id": "1834",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/timemoney_pu_01012021.pdf",
+            "stem": "timemoney_pu_01012021"
+          },
+          {
+            "web_id": "1871",
+            "url": "https://alfabank.servicecdn.ru/media/moscow/retail/tariffs/timemoney_pu_01112020.pdf",
+            "stem": "timemoney_pu_01112020"
+          }
+        ]
+      }
+    ]
+  },
+  "stage2": {
+    "method": "minhash",
+    "threshold": 0.92,
+    "clusters_found": 21,
+    "pages_removed": 73,
+    "clusters": [
+      {
+        "size": 2,
+        "kept_web_id": "410",
+        "kept_url": "https://alfabank.ru/lp/retail/debit/welcome-combo-card/",
+        "removed": [
+          {
+            "web_id": "1202",
+            "url": "https://alfabank.ru/lp/retail/debit/welcome-combo-card-30/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "1253",
+        "kept_url": "https://alfabank.ru/make-money/deposits/",
+        "removed": [
+          {
+            "web_id": "1259",
+            "url": "https://alfabank.ru/make-money/deposits/vklady-v-samare/"
+          }
+        ]
+      },
+      {
+        "size": 7,
+        "kept_web_id": "1898",
+        "kept_url": "https://alfabank.ru/help/t/retail/creditcards/kreditnaya-karta-alfa-travel/78-nachalo-ispolzovaniya/kak-poluchit-kartu/?oirutpspid=1755725625649_4325119d132ded2992132fbb46a4342b_stc89ofn6hg49hl3&oirutpspsc=1755725735552_29ec277469d298aeb2585411d52e6bfc_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755725735552_11cee4d4_013500c3_cbde8b55e3fb7b313634dd6b89859ea4_9cBAZCwYp%2FrDnm8igQYUemM3vaEJVAb%2Bo9oPMxGQwCEcLPzdtdQy09va%2Fw6HhrMSWgTkmIAMrWNHJlSYsVV9YElFZfqADon59BAgVF1c7EhVIrLz3mqrn1K2NlIoVNRIIG3tlNxlNtrh3e0wCNcGe1ONvezUEKTlmNn8fRPi0hY%2BS66v10Ncle20AW1h2L32aBbT%2BvLOv2P753euPEjdGWRx4cX92U%2Bes4dSVmqOywoiez%2BziRMz%2BsMyjhKP1AItl%2BtKJk6SMQSdeGk9ggS0QNj%2Br0qz0pLwWn8uasHbeWV5EhOIh9wu4sxmdmzzrj50XxTlcdotfNpwBSDFXurbnnZy4jA43WMvAV1p9Zxg9H40S9sHe8cgzke6muZVILBUPfnoXYSxI%2FD7jw8qIkJTJ39lBIjhf25yS5bkmvFdrCCxQldZUFwj%2BDWf5iQuXnxococG89uaiSxkx0dm3vL2WxQ5vGevBwXe5sxNZ142cS1xO83pY1MmVD4aax5TB7dBuClICGKnbEfYQ0AdFDjv0p5jE0%2F3m370%2FhNCztmKC%2FtxlcRAWM1%2FKOXR4SQMjQhcxDnvtSokFemRjX0hSpaGOlJPz5OrF2Dk7Lh4LCHStdceueidh1EiVM%2B4PuoV61pA6xLGvgJWDeF945PPdhr%2BdN710V8PTWPe1hLuz%2FZwKRxGGUCk3N0229OdS4Oq5rZ6QxaNk6gVNNjAjCxwF8KyZ086yv6mQgH1zZvIXQTAoERcF%2BeLs28u8sqWVjox3a1BeRfFiACNK35HQWO1rknZXdUywjYOylpehBiwBYvVh0tTDuwSStY0%2BcAdbzEKVKd4QxvoH8fTI%2FbKmm6%2BBvRB1k2TCK2PsD5z2ZyHKYLdrnHKEeW9AVgs9WjDQ2ra%2Fv1%2FQZLlssnRKeXFgWm1HNGobFUUj5Gql4YulclIxQ%2BHUa%2B2KtpH%2BXQE0J47GB3QlDQA2Vtlcmqu3wszZ5fMEHov0ruc5tuP3mx7yfdouUJ9urZe9aSBuUwsrBGVRKDbzo7sZ3BqtD1S95oTn2R3SIaifvZfYk52qtsHP2OTwBTcXIiw5RVBea3R5G0p6LwFUXB0RBQVu4FfatPrtlQaEvwNQ%2BkH9piTXq88Z4N3kb5Yu19Gmem6gqnZ8W74YGWCucsrcj%2FuOoJZKgkwkMLIyJUuVlhr2h8n2yz%2FN2CbLwpAc1WCSMf8qxAAs%2BTXSHsgW61SKpXUubDdOP2YMWPNr3srfkcTYrSOWKn75TG%2FP7Ss6SCY3yuVB1iyr8qhYqgQFoCpQxFI9ohQ%3D%3D",
+        "removed": [
+          {
+            "web_id": "426",
+            "url": "https://alfabank.ru/lp/techoverstart/"
+          },
+          {
+            "web_id": "457",
+            "url": "https://alfabank.ru/mobile/map/"
+          },
+          {
+            "web_id": "533",
+            "url": "https://alfabank.ru/retail/tariffs/update/2021/"
+          },
+          {
+            "web_id": "1380",
+            "url": "https://alfabank.ru/retail/tariffs/update/2015-4-30-34535/"
+          },
+          {
+            "web_id": "1582",
+            "url": "https://alfabank.ru/about/cookies/"
+          },
+          {
+            "web_id": "1730",
+            "url": "https://alfabank.ru/sme/shortpage/start/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "726",
+        "kept_url": "https://alfabank.ru/sme/profits/ipoteka-dlya-ip/",
+        "removed": [
+          {
+            "web_id": "1650",
+            "url": "https://alfabank.ru/sme/profits/businessipoteka/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "434",
+        "kept_url": "https://alfabank.ru/make-money/investments/catalog/currencies/",
+        "removed": [
+          {
+            "web_id": "1687",
+            "url": "https://alfabank.ru/make-money/investments/catalog/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "169",
+        "kept_url": "https://alfabank.ru/get-money/credit-cards/visa-gold/",
+        "removed": [
+          {
+            "web_id": "156",
+            "url": "https://alfabank.ru/get-money/credit-cards/100-days-gold/"
+          }
+        ]
+      },
+      {
+        "size": 3,
+        "kept_web_id": "792",
+        "kept_url": "https://alfabank.ru/sme/ved/shortpage/",
+        "removed": [
+          {
+            "web_id": "88",
+            "url": "https://alfabank.ru/corporate/rko/abm/delivery/"
+          },
+          {
+            "web_id": "1718",
+            "url": "https://alfabank.ru/sme/shortpage/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "1747",
+        "kept_url": "https://alfabank.ru/everyday/debit-cards/alfacard-premium/",
+        "removed": [
+          {
+            "web_id": "863",
+            "url": "https://alfabank.ru/everyday/debit-cards/aeroflot-premium/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "1748",
+        "kept_url": "https://alfabank.ru/everyday/debit-cards/childcard/",
+        "removed": [
+          {
+            "web_id": "868",
+            "url": "https://alfabank.ru/everyday/debit-cards/childcard/12-let/"
+          }
+        ]
+      },
+      {
+        "size": 5,
+        "kept_web_id": "167",
+        "kept_url": "https://alfabank.ru/get-money/credit-cards/s-plokhoy-kreditnoy-istoriey/",
+        "removed": [
+          {
+            "web_id": "174",
+            "url": "https://alfabank.ru/get-money/credit-cards/zajm-na-kartu-pensioneram/"
+          },
+          {
+            "web_id": "176",
+            "url": "https://alfabank.ru/get-money/credit-cards/zaym-s-18-let/"
+          },
+          {
+            "web_id": "931",
+            "url": "https://alfabank.ru/get-money/credit-cards/mikrozajmy-bez-spravok/"
+          },
+          {
+            "web_id": "934",
+            "url": "https://alfabank.ru/get-money/credit-cards/s-bolshim-limitom/"
+          }
+        ]
+      },
+      {
+        "size": 20,
+        "kept_web_id": "146",
+        "kept_url": "https://alfabank.ru/get-money/credit/3-mln-rublej/",
+        "removed": [
+          {
+            "web_id": "177",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-adv/"
+          },
+          {
+            "web_id": "179",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash/bystryj/"
+          },
+          {
+            "web_id": "180",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-chelyabinsk/"
+          },
+          {
+            "web_id": "182",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-izhevsk/"
+          },
+          {
+            "web_id": "183",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-orenburg/"
+          },
+          {
+            "web_id": "186",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-ryazan/"
+          },
+          {
+            "web_id": "188",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-sankt-peterburg/"
+          },
+          {
+            "web_id": "192",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-tula/"
+          },
+          {
+            "web_id": "193",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-yaroslavl/"
+          },
+          {
+            "web_id": "196",
+            "url": "https://alfabank.ru/get-money/credit/dlya-studentov/"
+          },
+          {
+            "web_id": "203",
+            "url": "https://alfabank.ru/get-money/credit/na-kartu/za-5-minut/"
+          },
+          {
+            "web_id": "940",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-kemerovo/"
+          },
+          {
+            "web_id": "946",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-samara/"
+          },
+          {
+            "web_id": "948",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-stavropol/"
+          },
+          {
+            "web_id": "949",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-tyumen/"
+          },
+          {
+            "web_id": "950",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-volgograd/"
+          },
+          {
+            "web_id": "951",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-voronezh/"
+          },
+          {
+            "web_id": "958",
+            "url": "https://alfabank.ru/get-money/credit/na-kartu/bez-poruchitelej/"
+          },
+          {
+            "web_id": "989",
+            "url": "https://alfabank.ru/get-money/credit/za-5-minut/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "226",
+        "kept_url": "https://alfabank.ru/get-money/mortgage/dokumenty-dlya-ipoteki/",
+        "removed": [
+          {
+            "web_id": "244",
+            "url": "https://alfabank.ru/get-money/mortgage/ipoteka-po-2-dokumentam/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "729",
+        "kept_url": "https://alfabank.ru/sme/profits/kredit-dlya-biznesa-pod-zalog-nedvizhimosti/",
+        "removed": [
+          {
+            "web_id": "732",
+            "url": "https://alfabank.ru/sme/profits/kredit-na-oborudovanie-dlya-biznesa/"
+          }
+        ]
+      },
+      {
+        "size": 12,
+        "kept_web_id": "769",
+        "kept_url": "https://alfabank.ru/sme/raschetnyj-schet/yekaterinburg/",
+        "removed": [
+          {
+            "web_id": "742",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/artem/"
+          },
+          {
+            "web_id": "744",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/bryansk/"
+          },
+          {
+            "web_id": "746",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/cheboksary/"
+          },
+          {
+            "web_id": "747",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/chita/"
+          },
+          {
+            "web_id": "754",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/kirov/"
+          },
+          {
+            "web_id": "755",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/krasnodar/"
+          },
+          {
+            "web_id": "756",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/moscow/"
+          },
+          {
+            "web_id": "763",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/sochi/"
+          },
+          {
+            "web_id": "764",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/sortavala/"
+          },
+          {
+            "web_id": "766",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/tula/"
+          },
+          {
+            "web_id": "767",
+            "url": "https://alfabank.ru/sme/raschetnyj-schet/ulan-ude/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "808",
+        "kept_url": "https://alfabank.ru/alfa-investor/open-acc/",
+        "removed": [
+          {
+            "web_id": "810",
+            "url": "https://alfabank.ru/alfa-investor/stocks/t/"
+          }
+        ]
+      },
+      {
+        "size": 5,
+        "kept_web_id": "869",
+        "kept_url": "https://alfabank.ru/everyday/debit-cards/ekaterinburg/",
+        "removed": [
+          {
+            "web_id": "876",
+            "url": "https://alfabank.ru/everyday/debit-cards/nakopitelnie/"
+          },
+          {
+            "web_id": "877",
+            "url": "https://alfabank.ru/everyday/debit-cards/novosibirsk/"
+          },
+          {
+            "web_id": "880",
+            "url": "https://alfabank.ru/everyday/debit-cards/samara/"
+          },
+          {
+            "web_id": "882",
+            "url": "https://alfabank.ru/everyday/debit-cards/ufa/"
+          }
+        ]
+      },
+      {
+        "size": 4,
+        "kept_web_id": "929",
+        "kept_url": "https://alfabank.ru/get-money/credit-cards/ekspress/",
+        "removed": [
+          {
+            "web_id": "172",
+            "url": "https://alfabank.ru/get-money/credit-cards/za-15-minut/"
+          },
+          {
+            "web_id": "173",
+            "url": "https://alfabank.ru/get-money/credit-cards/za-5-minut/"
+          },
+          {
+            "web_id": "932",
+            "url": "https://alfabank.ru/get-money/credit-cards/online/ekaterinburg/"
+          }
+        ]
+      },
+      {
+        "size": 3,
+        "kept_web_id": "937",
+        "kept_url": "https://alfabank.ru/get-money/credit-cards/zayavka/",
+        "removed": [
+          {
+            "web_id": "159",
+            "url": "https://alfabank.ru/get-money/credit-cards/60-days-grace/"
+          },
+          {
+            "web_id": "1025",
+            "url": "https://alfabank.ru/help/articles/credit-cards/"
+          }
+        ]
+      },
+      {
+        "size": 9,
+        "kept_web_id": "945",
+        "kept_url": "https://alfabank.ru/get-money/credit/credit-cash-rostov-na-donu/",
+        "removed": [
+          {
+            "web_id": "178",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-barnaul/"
+          },
+          {
+            "web_id": "184",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-perm/"
+          },
+          {
+            "web_id": "189",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-saratov/"
+          },
+          {
+            "web_id": "191",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-tolyatti/"
+          },
+          {
+            "web_id": "941",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-kursk/"
+          },
+          {
+            "web_id": "942",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-omsk/"
+          },
+          {
+            "web_id": "944",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-penza/"
+          },
+          {
+            "web_id": "947",
+            "url": "https://alfabank.ru/get-money/credit/credit-cash-sochi/"
+          }
+        ]
+      },
+      {
+        "size": 2,
+        "kept_web_id": "148",
+        "kept_url": "https://alfabank.ru/get-money/credit/500000-rublej/",
+        "removed": [
+          {
+            "web_id": "963",
+            "url": "https://alfabank.ru/get-money/credit/na-kartu/na-200000-rublej/"
+          }
+        ]
+      },
+      {
+        "size": 4,
+        "kept_web_id": "968",
+        "kept_url": "https://alfabank.ru/get-money/credit/pod-zalog/",
+        "removed": [
+          {
+            "web_id": "970",
+            "url": "https://alfabank.ru/get-money/credit/pod-zalog-11-let/"
+          },
+          {
+            "web_id": "973",
+            "url": "https://alfabank.ru/get-money/credit/pod-zalog-7-5-mln/"
+          },
+          {
+            "web_id": "974",
+            "url": "https://alfabank.ru/get-money/credit/pod-zalog-8-let/"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+# Базовое
+python-dotenv>=1.0
+numpy>=1.26
+pandas>=2.0
+tqdm>=4.66
+requests>=2.31
+
+# Эмбеддинги и реранкер (bge-m3, bge-reranker-v2-m3)
+torch>=2.1
+transformers>=4.40
+FlagEmbedding>=1.2
+
+# Чанкование
+chonkie>=0.5            # AdaptiveSemanticChunker для HTML
+razdel>=0.5             # сегментация русских предложений
+langchain-text-splitters>=0.3   # RecursiveCharacterTextSplitter для PDF
+
+# Поиск
+rank_bm25>=0.2.2
+
+# Дедупликация корпуса
+datasketch>=1.6         # MinHash + LSH
+
+# Бэкенды генерации
+mlx>=0.22               # локально, Apple Silicon
+mlx-lm>=0.22
+openai>=1.40            # клиент для Together AI (OpenAI-совместимый)
+
+# Локальная оценка (eval/)
+bert-score>=0.3.13

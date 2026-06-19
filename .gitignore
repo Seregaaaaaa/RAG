@@ -1,0 +1,13 @@
+.env
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+submissions/
+artifacts/debug_*.jsonl
+artifacts/*.log
+.DS_Store
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/

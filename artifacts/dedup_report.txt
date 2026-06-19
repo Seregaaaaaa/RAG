@@ -1,0 +1,197 @@
+Deduplication report
+============================================================
+Input:   1937 pages
+Output:  1719 pages
+Removed: 218 (11.3%)
+
+Stage 0 — exact dedup
+----------------------------------------
+  Empty pages:     41
+  URL duplicates:  24
+  Text duplicates: 12
+
+Stage 1 — version families  (strategy: newest)
+----------------------------------------
+  Families with >1 version: 16
+  Documents removed:        68
+
+  alfa                                      34 → 1  kept=1706 (alfa_1082025.pdf)  date=2025-08-01
+    - removed 1810   alfa_5072025
+    - removed 1811   alfa_01062025
+    - removed 1812   alfa_25042025_1
+    - removed 1813   alfa_132025
+    - removed 1814   alfa_01022025
+    - removed 1815   alfa_01012025
+    - removed 1816   alfa_05122024
+    - removed 1817   alfa_01122024
+    - removed 1818   alfa_06092024
+    - removed 1819   alfa_01092024
+    - removed 1820   alfa_01082024
+    - removed 1821   alfa_01072024
+    - removed 1822   alfa_01062024
+    - removed 1828   alfa_01042024
+    - removed 1833   alfa_01032024
+    - removed 1837   alfa_06022024
+    - removed 1838   alfa_01122023
+    - removed 1839   alfa_01112023
+    - removed 1840   alfa_01102023
+    - removed 1841   alfa_01092023
+    - removed 1842   alfa_01082023
+    - removed 1843   alfa_01062023
+    - removed 1844   alfa_01042023
+    - removed 1845   alfa_01022023
+    - removed 1847   alfa_01122022
+    - removed 1848   alfa_01112022
+    - removed 1849   alfa_01102022
+    - removed 1850   alfa_01082022
+    - removed 1851   alfa_01072022
+    - removed 1852   alfa_01062022
+    - removed 1853   alfa_18.04.2022
+    - removed 1854   alfa_11.03.2022
+    - removed 1857   alfa_01102021_V2
+  invest_prof                               7 → 1  kept=1787 (invest_prof_v7.pdf)
+    - removed 1788   invest_prof_v6
+    - removed 1789   invest_prof_v5
+    - removed 1790   invest_prof_v4
+    - removed 1791   invest_prof_v3
+    - removed 1792   invest_prof_v2
+    - removed 1793   invest_prof
+  pravila_perevod_bez_otkr_scheta_bpa_pochta  5 → 1  kept=1781 (pravila_perevod_bez_otkr_scheta_bpa_pochta_26052025.pdf)  date=2025-05-26
+    - removed 1782   pravila_perevod_bez_otkr_scheta_bpa_pochta_20032025
+    - removed 1798   pravila_perevod_bez_otkr_scheta_bpa_pochta_17012025
+    - removed 1799   pravila_perevod_bez_otkr_scheta_bpa_pochta_30092024
+    - removed 1802   pravila_perevod_bez_otkr_scheta_bpa_pochta_26012023
+  alfa_sa                                   4 → 1  kept=1860 (alfa_sa_01042021.pdf)  date=2021-04-01
+    - removed 1864   alfa_sa_01022021
+    - removed 1868   alfa_sa_01012021
+    - removed 1869   alfa_sa_01112020
+  private                                   4 → 1  kept=1858 (private_06082021.pdf)  date=2021-08-06
+    - removed 1859   private_01072021
+    - removed 1862   private_02022021
+    - removed 1867   private_01012021
+  rules_pravila_pokupki_slitkov_dragmetallov  4 → 1  kept=1779 (rules_pravila_pokupki_slitkov_dragmetallov_18032025.pdf)  date=2025-03-18
+    - removed 1780   rules_pravila_pokupki_slitkov_dragmetallov_v3
+    - removed 1800   rules_pravila_pokupki_slitkov_dragmetallov_v2
+    - removed 1803   rules_pravila_pokupki_slitkov_dragmetallov_v1
+  airplane                                  3 → 1  kept=1823 (airplane_01_06_2024.pdf)  date=2024-06-01
+    - removed 1829   airplane_01_02_2021_1
+    - removed 1866   airplane_01.02.2017
+  blitz                                     3 → 1  kept=1831 (blitz_1042024.pdf)  date=2024-04-01
+    - removed 1835   blitz_01012021
+    - removed 1872   blitz_01112020
+  current                                   3 → 1  kept=1855 (current_01072021_2.pdf)  date=2021-07-01
+    - removed 1861   current_16062021
+    - removed 1863   current_13.04.2020
+  nakopilka                                 3 → 1  kept=1824 (nakopilka_01012021.pdf)  date=2021-01-01
+    - removed 1870   nakopilka_01112020
+    - removed 1874   nakopilka_16122020_
+  now7                                      3 → 1  kept=1832 (now7_1042024.pdf)  date=2024-04-01
+    - removed 1836   now7_01012021
+    - removed 1873   now7_01112020
+  timemoney_pu                              3 → 1  kept=1830 (timemoney_pu_1042024.pdf)  date=2024-04-01
+    - removed 1834   timemoney_pu_01012021
+    - removed 1871   timemoney_pu_01112020
+  ct                                        2 → 1  kept=1760 (ct-12-5062025.pdf)  date=2025-06-05
+    - removed 1761   ct-12-30052025
+  dogovor_cbo                               2 → 1  kept=1704 (dogovor_cbo_1082025.pdf)  date=2025-08-01
+    - removed 1705   dogovor_cbo_1072025
+  dogovor_x5                                2 → 1  kept=1758 (dogovor_x5_30062025.pdf)  date=2025-06-30
+    - removed 1762   dogovor_x5_5062025
+  fly-s7                                    2 → 1  kept=1827 (fly-s7_01_02_21_1.pdf)  date=2021-02-01
+    - removed 1865   fly-s7_08.09.17
+
+Stage 2 — near-duplicates (minhash  threshold=0.92)
+----------------------------------------
+  Clusters found: 21
+  Pages removed:  73
+
+  Cluster size=2  kept=410 https://alfabank.ru/lp/retail/debit/welcome-combo-card/
+    - removed 1202   https://alfabank.ru/lp/retail/debit/welcome-combo-card-30/
+  Cluster size=2  kept=1253 https://alfabank.ru/make-money/deposits/
+    - removed 1259   https://alfabank.ru/make-money/deposits/vklady-v-samare/
+  Cluster size=7  kept=1898 https://alfabank.ru/help/t/retail/creditcards/kreditnaya-karta-alfa-travel/78-nachalo-ispolzovaniya/kak-poluchit-kartu/?oirutpspid=1755725625649_4325119d132ded2992132fbb46a4342b_stc89ofn6hg49hl3&oirutpspsc=1755725735552_29ec277469d298aeb2585411d52e6bfc_ux4GUPXCZyHjlxm8UvGZ0LV9VPUWGWRV6syNuJH.kKcZ&oirutpspjs=1755725735552_11cee4d4_013500c3_cbde8b55e3fb7b313634dd6b89859ea4_9cBAZCwYp%2FrDnm8igQYUemM3vaEJVAb%2Bo9oPMxGQwCEcLPzdtdQy09va%2Fw6HhrMSWgTkmIAMrWNHJlSYsVV9YElFZfqADon59BAgVF1c7EhVIrLz3mqrn1K2NlIoVNRIIG3tlNxlNtrh3e0wCNcGe1ONvezUEKTlmNn8fRPi0hY%2BS66v10Ncle20AW1h2L32aBbT%2BvLOv2P753euPEjdGWRx4cX92U%2Bes4dSVmqOywoiez%2BziRMz%2BsMyjhKP1AItl%2BtKJk6SMQSdeGk9ggS0QNj%2Br0qz0pLwWn8uasHbeWV5EhOIh9wu4sxmdmzzrj50XxTlcdotfNpwBSDFXurbnnZy4jA43WMvAV1p9Zxg9H40S9sHe8cgzke6muZVILBUPfnoXYSxI%2FD7jw8qIkJTJ39lBIjhf25yS5bkmvFdrCCxQldZUFwj%2BDWf5iQuXnxococG89uaiSxkx0dm3vL2WxQ5vGevBwXe5sxNZ142cS1xO83pY1MmVD4aax5TB7dBuClICGKnbEfYQ0AdFDjv0p5jE0%2F3m370%2FhNCztmKC%2FtxlcRAWM1%2FKOXR4SQMjQhcxDnvtSokFemRjX0hSpaGOlJPz5OrF2Dk7Lh4LCHStdceueidh1EiVM%2B4PuoV61pA6xLGvgJWDeF945PPdhr%2BdN710V8PTWPe1hLuz%2FZwKRxGGUCk3N0229OdS4Oq5rZ6QxaNk6gVNNjAjCxwF8KyZ086yv6mQgH1zZvIXQTAoERcF%2BeLs28u8sqWVjox3a1BeRfFiACNK35HQWO1rknZXdUywjYOylpehBiwBYvVh0tTDuwSStY0%2BcAdbzEKVKd4QxvoH8fTI%2FbKmm6%2BBvRB1k2TCK2PsD5z2ZyHKYLdrnHKEeW9AVgs9WjDQ2ra%2Fv1%2FQZLlssnRKeXFgWm1HNGobFUUj5Gql4YulclIxQ%2BHUa%2B2KtpH%2BXQE0J47GB3QlDQA2Vtlcmqu3wszZ5fMEHov0ruc5tuP3mx7yfdouUJ9urZe9aSBuUwsrBGVRKDbzo7sZ3BqtD1S95oTn2R3SIaifvZfYk52qtsHP2OTwBTcXIiw5RVBea3R5G0p6LwFUXB0RBQVu4FfatPrtlQaEvwNQ%2BkH9piTXq88Z4N3kb5Yu19Gmem6gqnZ8W74YGWCucsrcj%2FuOoJZKgkwkMLIyJUuVlhr2h8n2yz%2FN2CbLwpAc1WCSMf8qxAAs%2BTXSHsgW61SKpXUubDdOP2YMWPNr3srfkcTYrSOWKn75TG%2FP7Ss6SCY3yuVB1iyr8qhYqgQFoCpQxFI9ohQ%3D%3D
+    - removed 426    https://alfabank.ru/lp/techoverstart/
+    - removed 457    https://alfabank.ru/mobile/map/
+    - removed 533    https://alfabank.ru/retail/tariffs/update/2021/
+    - removed 1380   https://alfabank.ru/retail/tariffs/update/2015-4-30-34535/
+    - removed 1582   https://alfabank.ru/about/cookies/
+    - removed 1730   https://alfabank.ru/sme/shortpage/start/
+  Cluster size=2  kept=726 https://alfabank.ru/sme/profits/ipoteka-dlya-ip/
+    - removed 1650   https://alfabank.ru/sme/profits/businessipoteka/
+  Cluster size=2  kept=434 https://alfabank.ru/make-money/investments/catalog/currencies/
+    - removed 1687   https://alfabank.ru/make-money/investments/catalog/
+  Cluster size=2  kept=169 https://alfabank.ru/get-money/credit-cards/visa-gold/
+    - removed 156    https://alfabank.ru/get-money/credit-cards/100-days-gold/
+  Cluster size=3  kept=792 https://alfabank.ru/sme/ved/shortpage/
+    - removed 88     https://alfabank.ru/corporate/rko/abm/delivery/
+    - removed 1718   https://alfabank.ru/sme/shortpage/
+  Cluster size=2  kept=1747 https://alfabank.ru/everyday/debit-cards/alfacard-premium/
+    - removed 863    https://alfabank.ru/everyday/debit-cards/aeroflot-premium/
+  Cluster size=2  kept=1748 https://alfabank.ru/everyday/debit-cards/childcard/
+    - removed 868    https://alfabank.ru/everyday/debit-cards/childcard/12-let/
+  Cluster size=5  kept=167 https://alfabank.ru/get-money/credit-cards/s-plokhoy-kreditnoy-istoriey/
+    - removed 174    https://alfabank.ru/get-money/credit-cards/zajm-na-kartu-pensioneram/
+    - removed 176    https://alfabank.ru/get-money/credit-cards/zaym-s-18-let/
+    - removed 931    https://alfabank.ru/get-money/credit-cards/mikrozajmy-bez-spravok/
+    - removed 934    https://alfabank.ru/get-money/credit-cards/s-bolshim-limitom/
+  Cluster size=20  kept=146 https://alfabank.ru/get-money/credit/3-mln-rublej/
+    - removed 177    https://alfabank.ru/get-money/credit/credit-cash-adv/
+    - removed 179    https://alfabank.ru/get-money/credit/credit-cash/bystryj/
+    - removed 180    https://alfabank.ru/get-money/credit/credit-cash-chelyabinsk/
+    - removed 182    https://alfabank.ru/get-money/credit/credit-cash-izhevsk/
+    - removed 183    https://alfabank.ru/get-money/credit/credit-cash-orenburg/
+    - removed 186    https://alfabank.ru/get-money/credit/credit-cash-ryazan/
+    - removed 188    https://alfabank.ru/get-money/credit/credit-cash-sankt-peterburg/
+    - removed 192    https://alfabank.ru/get-money/credit/credit-cash-tula/
+    - removed 193    https://alfabank.ru/get-money/credit/credit-cash-yaroslavl/
+    - removed 196    https://alfabank.ru/get-money/credit/dlya-studentov/
+    - removed 203    https://alfabank.ru/get-money/credit/na-kartu/za-5-minut/
+    - removed 940    https://alfabank.ru/get-money/credit/credit-cash-kemerovo/
+    - removed 946    https://alfabank.ru/get-money/credit/credit-cash-samara/
+    - removed 948    https://alfabank.ru/get-money/credit/credit-cash-stavropol/
+    - removed 949    https://alfabank.ru/get-money/credit/credit-cash-tyumen/
+    - removed 950    https://alfabank.ru/get-money/credit/credit-cash-volgograd/
+    - removed 951    https://alfabank.ru/get-money/credit/credit-cash-voronezh/
+    - removed 958    https://alfabank.ru/get-money/credit/na-kartu/bez-poruchitelej/
+    - removed 989    https://alfabank.ru/get-money/credit/za-5-minut/
+  Cluster size=2  kept=226 https://alfabank.ru/get-money/mortgage/dokumenty-dlya-ipoteki/
+    - removed 244    https://alfabank.ru/get-money/mortgage/ipoteka-po-2-dokumentam/
+  Cluster size=2  kept=729 https://alfabank.ru/sme/profits/kredit-dlya-biznesa-pod-zalog-nedvizhimosti/
+    - removed 732    https://alfabank.ru/sme/profits/kredit-na-oborudovanie-dlya-biznesa/
+  Cluster size=12  kept=769 https://alfabank.ru/sme/raschetnyj-schet/yekaterinburg/
+    - removed 742    https://alfabank.ru/sme/raschetnyj-schet/artem/
+    - removed 744    https://alfabank.ru/sme/raschetnyj-schet/bryansk/
+    - removed 746    https://alfabank.ru/sme/raschetnyj-schet/cheboksary/
+    - removed 747    https://alfabank.ru/sme/raschetnyj-schet/chita/
+    - removed 754    https://alfabank.ru/sme/raschetnyj-schet/kirov/
+    - removed 755    https://alfabank.ru/sme/raschetnyj-schet/krasnodar/
+    - removed 756    https://alfabank.ru/sme/raschetnyj-schet/moscow/
+    - removed 763    https://alfabank.ru/sme/raschetnyj-schet/sochi/
+    - removed 764    https://alfabank.ru/sme/raschetnyj-schet/sortavala/
+    - removed 766    https://alfabank.ru/sme/raschetnyj-schet/tula/
+    - removed 767    https://alfabank.ru/sme/raschetnyj-schet/ulan-ude/
+  Cluster size=2  kept=808 https://alfabank.ru/alfa-investor/open-acc/
+    - removed 810    https://alfabank.ru/alfa-investor/stocks/t/
+  Cluster size=5  kept=869 https://alfabank.ru/everyday/debit-cards/ekaterinburg/
+    - removed 876    https://alfabank.ru/everyday/debit-cards/nakopitelnie/
+    - removed 877    https://alfabank.ru/everyday/debit-cards/novosibirsk/
+    - removed 880    https://alfabank.ru/everyday/debit-cards/samara/
+    - removed 882    https://alfabank.ru/everyday/debit-cards/ufa/
+  Cluster size=4  kept=929 https://alfabank.ru/get-money/credit-cards/ekspress/
+    - removed 172    https://alfabank.ru/get-money/credit-cards/za-15-minut/
+    - removed 173    https://alfabank.ru/get-money/credit-cards/za-5-minut/
+    - removed 932    https://alfabank.ru/get-money/credit-cards/online/ekaterinburg/
+  Cluster size=3  kept=937 https://alfabank.ru/get-money/credit-cards/zayavka/
+    - removed 159    https://alfabank.ru/get-money/credit-cards/60-days-grace/
+    - removed 1025   https://alfabank.ru/help/articles/credit-cards/
+  Cluster size=9  kept=945 https://alfabank.ru/get-money/credit/credit-cash-rostov-na-donu/
+    - removed 178    https://alfabank.ru/get-money/credit/credit-cash-barnaul/
+    - removed 184    https://alfabank.ru/get-money/credit/credit-cash-perm/
+    - removed 189    https://alfabank.ru/get-money/credit/credit-cash-saratov/
+    - removed 191    https://alfabank.ru/get-money/credit/credit-cash-tolyatti/
+    - removed 941    https://alfabank.ru/get-money/credit/credit-cash-kursk/
+    - removed 942    https://alfabank.ru/get-money/credit/credit-cash-omsk/
+    - removed 944    https://alfabank.ru/get-money/credit/credit-cash-penza/
+    - removed 947    https://alfabank.ru/get-money/credit/credit-cash-sochi/
+  Cluster size=2  kept=148 https://alfabank.ru/get-money/credit/500000-rublej/
+    - removed 963    https://alfabank.ru/get-money/credit/na-kartu/na-200000-rublej/
